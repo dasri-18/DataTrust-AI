@@ -1,0 +1,16 @@
+DATA_TRUST_PAGES = {
+    "Home": "home",
+    "Upload Dataset": "upload_dataset",
+    "Dataset Overview": "dataset_overview",
+    "Quality Audit": "quality_audit",
+    "ML Risk Analysis": "ml_risk_analysis",
+    "Recommendations": "recommendations",
+    "Repair & Approval": "repair_approval",
+    "Re-Audit": "re_audit",
+    "Before vs After": "before_after",
+    "ML Impact": "ml_impact",
+    "Trustworthiness": "trustworthiness",
+    "Benchmark": "benchmark",
+    "Final Report": "final_report",
+    "About": "about",
+}
