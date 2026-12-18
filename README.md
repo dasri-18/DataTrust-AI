@@ -91,12 +91,34 @@ DataTrust-AI/
 
 ## Project workflow
 
-Upload dataset → Profile dataset → Audit quality → Analyze ML risks → Review recommendations → Approve repair → Re-audit → Compare before/after → Validate ML impact → Generate final report.
+Upload dataset → Profile dataset → Audit quality → Analyze ML risks → Review recommendations → Preview and apply selected repairs → Approve cleaned dataset → Re-audit → Compare before/after → Validate ML impact → Generate final report.
 
-## Note on branding
+The Before vs After and Re-Audit pages compare the untouched raw dataset with a suggested repair preview, then with the approved cleaned dataset. Missing and duplicate counts reach zero in the preview when those repairs can be applied; the raw dataset stays unchanged, and cleaned exports are available after approval.
 
-The project expects a logo file at `assets/logo.png`. If the logo is not present yet, place it there before the final demonstration.
+## Current implementation status
 
-## Future development
+The MVP workflow is now functional:
 
-The current foundation is intentionally limited to the Task 1 UI and modular project skeleton. Later tasks will add dataset upload, profiling, quality checks, anomaly detection, repair approval, ML validation, benchmarking, and PDF reporting.
+- CSV and Excel dataset upload.
+- Dataset overview with row, column, missing-value, and duplicate counts.
+- Column-level quality audit.
+- Structural risk detection for missing values, duplicates, and constant columns.
+- Explainable repair recommendations.
+- Human approval before missing-value imputation and duplicate removal.
+- Recommendation-priority and ML-risk charts.
+- Re-audit and before-vs-after comparison.
+- Baseline classification evaluation with a selectable target column.
+- CSV and Excel dataset exports, plus a downloadable PDF report with analysis charts.
+- Collapsible Streamlit sidebar with a visible expand control.
+
+## Remaining development
+
+The following advanced tasks are still planned:
+
+- Dedicated anomaly detection and outlier scoring.
+- Advanced target-aware leakage analysis and anomaly scoring.
+- Rich trustworthiness scoring and benchmark datasets.
+- HTML report generation and persisted project sessions.
+- Automated tests and production-grade validation for larger datasets.
+
+The logo is intentionally omitted until the final branding asset is available.
